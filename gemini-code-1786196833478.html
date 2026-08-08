@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Dia dos Pais!</title>
+    <!-- Fonte Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --spfc-vermelho: #E30613;
+            --spfc-preto: #111111;
+            --spfc-branco: #FFFFFF;
+            --cinza-claro: #F4F4F9;
+            --texto-dark: #222222;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        body {
+            background-color: var(--cinza-claro);
+            color: var(--texto-dark);
+            line-height: 1.6;
+        }
+
+        /* Topo / Header */
+        header {
+            background: linear-gradient(135deg, var(--spfc-preto) 0%, var(--spfc-vermelho) 100%);
+            color: var(--spfc-branco);
+            text-align: center;
+            padding: 60px 20px;
+            border-bottom: 8px solid var(--spfc-branco);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+
+        /* Faixa Tricolor Decorativa */
+        .faixa-tricolor {
+            display: flex;
+            height: 10px;
+            width: 100%;
+        }
+        .faixa-vermelha { background-color: var(--spfc-vermelho); flex: 1; }
+        .faixa-branca { background-color: var(--spfc-branco); flex: 1; }
+        .faixa-preta { background-color: var(--spfc-preto); flex: 1; }
+
+        header h1 {
+            font-size: 2.8rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        header p {
+            font-size: 1.3rem;
+            font-weight: 400;
+            opacity: 0.9;
+        }
+
+        /* Seção da Frase Bonita */
+        .mensagem-container {
+            max-width: 800px;
+            margin: 40px auto 20px;
+            padding: 0 20px;
+        }
+
+        .mensagem-card {
+            background-color: var(--spfc-branco);
+            border-left: 6px solid var(--spfc-vermelho);
+            border-right: 6px solid var(--spfc-preto);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+
+        .mensagem-card h2 {
+            color: var(--spfc-vermelho);
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+        }
+
+        .mensagem-card p {
+            font-size: 1.15rem;
+            color: #444;
+            font-style: italic;
+        }
+
+        /* Grid de Hobbies/Gostos */
+        .secao-titulo {
+            text-align: center;
+            margin: 50px 0 30px;
+            font-size: 2rem;
+            color: var(--spfc-preto);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .grid-hobbies {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            max-width: 1100px;
+            margin: 0 auto 60px;
+            padding: 0 20px;
+        }
+
+        .card-hobby {
+            background-color: var(--spfc-branco);
+            border-radius: 12px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-top: 4px solid var(--spfc-vermelho);
+        }
+
+        .card-hobby:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 25px rgba(227, 6, 19, 0.2);
+        }
+
+        .card-hobby .icone {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            display: inline-block;
+        }
+
+        .card-hobby h3 {
+            font-size: 1.3rem;
+            color: var(--spfc-preto);
+            margin-bottom: 10px;
+        }
+
+        .card-hobby p {
+            font-size: 0.95rem;
+            color: #666;
+        }
+
+        /* Destaque São Paulo FC */
+        .card-spfc {
+            border-top: 4px solid var(--spfc-preto);
+            background: linear-gradient(180deg, #ffffff 0%, #fff5f5 100%);
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: var(--spfc-preto);
+            color: var(--spfc-branco);
+            text-align: center;
+            padding: 25px 20px;
+            margin-top: 40px;
+        }
+
+        footer p {
+            font-size: 1rem;
+            opacity: 0.8;
+        }
+
+        footer span {
+            color: var(--spfc-vermelho);
+            font-weight: bold;
+        }
+
+        /* Responsividade para celulares */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            header p {
+                font-size: 1rem;
+            }
+            .mensagem-card p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Faixa Tricolor Superior -->
+    <div class="faixa-tricolor">
+        <div class="faixa-vermelha"></div>
+        <div class="faixa-branca"></div>
+        <div class="faixa-preta"></div>
+    </div>
+
+    <!-- Cabeçalho -->
+    <header>
+        <h1>Feliz Dia dos Pais!</h1>
+        <p>Para o melhor pai do mundo, um campeão dentro e fora de campo! ❤️🖤🤍</p>
+    </header>
+
+    <!-- Homenagem Especial -->
+    <main>
+        <section class="mensagem-container">
+            <div class="mensagem-card">
+                <h2>Uma Mensagem Especial</h2>
+                <p>
+                    "Pai, você é nossa maior inspiração, nosso exemplo de força, alegria e dedicação. 
+                    Obrigado por cada momento, por cada risada e por sempre estar ao nosso lado. 
+                    Que o seu dia seja tão incrível e especial quanto você é para todos nós!"
+                </p>
+            </div>
+        </section>
+
+        <!-- O que o pai ama -->
+        <h2 class="secao-titulo">As Grandes Paixões do Pai</h2>
+
+        <section class="grid-hobbies">
+            <!-- São Paulo FC -->
+            <div class="card-hobby card-spfc">
+                <div class="icone">⚽</div>
+                <h3>São Paulo FC</h3>
+                <p>A paixão tricolor que corre nas veias! Coração vermelho, preto e branco torcendo firme a cada jogo.</p>
+            </div>
+
+            <!-- Churrasco -->
+            <div class="card-hobby">
+                <div class="icone">🥩</div>
+                <h3>Churrasco de Respeito</h3>
+                <p>O verdadeiro mestre da grelha! Ninguém faz um churrasco tão saboroso e com tanta animação.</p>
+            </div>
+
+            <!-- Musicas -->
+            <div class="card-hobby">
+                <div class="icone">🎵</div>
+                <h3>Forró & Sertanejo</h3>
+                <p>Música boa não pode faltar! A trilha sonora perfeita para alegrar a casa e colocar todo mundo pra dançar.</p>
+            </div>
+
+            <!-- Malhar -->
+            <div class="card-hobby">
+                <div class="icone">🏋️‍♂️</div>
+                <h3>Foco na Academia</h3>
+                <p>Disciplina, saúde e energia total! Sempre mantendo o ritmo nos treinos e dando exemplo de superação.</p>
+            </div>
+
+            <!-- Parque -->
+            <div class="card-hobby">
+                <div class="icone">🌳</div>
+                <h3>Passeios no Parque</h3>
+                <p>Aquele momento especial para relaxar, renovar as energias, caminhar e curtir o ar livre na natureza.</p>
+            </div>
+
+            <!-- Filmes -->
+            <div class="card-hobby">
+                <div class="icone">🎬</div>
+                <h3>Sessão de Filmes</h3>
+                <p>O parceiro ideal para maratonar os melhores filmes e curtir um momento descansando em família.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>Feito com todo o amor do mundo para o <span>Melhor Pai</span>! ❤️</p>
+    </footer>
+
+    <!-- Faixa Tricolor Inferior -->
+    <div class="faixa-tricolor">
+        <div class="faixa-vermelha"></div>
+        <div class="faixa-branca"></div>
+        <div class="faixa-preta"></div>
+    </div>
+
+</body>
+</html>
